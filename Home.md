@@ -1,21 +1,28 @@
-## Maquina de codigo morse PARA NIÑOS que se conecta a la computadora para visualizar los mensajes entrantes, su traducción y para que los chicos puedan aprender jugando.
+### Maquina de código morse PARA NIÑOS que se conecta a la computadora para visualizar los mensajes entrantes, su traducción y para que los chicos puedan aprender jugando.
 
-### NO SOY PROGRAMADOR, lo hice para mi sobrina por que quiere ser ESPIA cuando sea grande y se venia su cumpleaños. El codigo es un plato de fideos caotico, pero te puede servir para saber lo que no hacer.
+![](https://github.com/Muguen8/morsecode/blob/main/portada/3.png)
 
-Comprimí los iconos asi que deberias descomprimirlos.
+### NO SOY PROGRAMADOR, lo hice para mi sobrina por que quiere ser ESPIA cuando sea grande y se venia su cumpleaños. El código es un plato de fideos caótico, pero te puede servir para saber lo que no hacer.
+Necesitas:
 
-El codigo del arduino esta hecho "MAL" para que el "RECONOCER" la linea o el punto no sea tan riguroso. Corto es punto, muy largo es linea.
+![](https://github.com/Muguen8/morsecode/blob/main/portada/8.png)
+![](https://github.com/Muguen8/morsecode/blob/main/portada/7.png)
 
-ARDUINO UNO
-PULSADOR
-UN PAR DE RESISTENCIAS
-UN BUZZER
+NECESITAS:
+-ARDUINO UNO
+-PULSADOR
+-UN PAR DE RESISTENCIAS
+-BUZZER
 
-PARA AGREGAR USUARIOS: modifica el archivo JSON ..\TATU\config\data_config
-PARA LAS IMAGENES DE PERFIL, podes usar una carpeta para que se repitan en loop (estilo GIF) o una imagen estatica
+![](https://github.com/Muguen8/morsecode/blob/main/portada/5.png)
 
-los iconos del programa son de iconos8.es
-los sonidos y musica de freesound.com
-las imagenes de varias partes de la web
+>>> PARA AGREGAR USUARIOS: modifica el archivo JSON ..\TATU\config\data_config
+>>> PARA LAS IMAGENES DE PERFIL, podes usar una carpeta para que se repitan en loop (estilo GIF) o una imagen estatica
+>>> Comprimí los iconos asi que deberias descomprimirlos.
+>>> Muy corto es punto, muy largo es linea. El codigo del arduino esta hecho "MAL" para que el "RECONOCER" la linea o el punto no sea tan riguroso.
 
-SI PARTE DEL CONTENIDO MULTIMEDIA TE PERTENECE Y CONSIDERAS QUE DEBE REMOVERSE, CONTACTAME EN: luca.navalesi@gmail.com Y LO SACAMOS. 
+|_los iconos del programa son de iconos8.es
+|_los sonidos y musica de freesound.org
+|_las imagenes de varias partes de la web
+
+##SI PARTE DEL CONTENIDO MULTIMEDIA TE PERTENECE Y CONSIDERAS QUE DEBE REMOVERSE, CONTACTAME EN: luca.navalesi@gmail.com Y LO SACAMOS. 
