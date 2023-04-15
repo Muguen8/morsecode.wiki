@@ -34,7 +34,11 @@ Como usarlo ?
 
 **Muy corto es punto, muy largo es linea. El codigo del arduino esta hecho "MAL" para que el "RECONOCER" la linea o el punto no sea tan riguroso.**
 
-carga el programa al arduino y realiza las conexiones. Una vez que ingreses 
+**carga el programa al arduino y realiza las conexiones. Una vez que ingreses**
+
+![](https://github.com/Muguen8/morsecode/blob/main/portada/WhatsApp%20Image%202023-04-15%20at%2013.40.40.jpeg) 
+
+FUENTE:::
 
 |_los iconos del programa son de iconos8.es
 
