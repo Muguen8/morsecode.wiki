@@ -44,6 +44,6 @@ FUENTE:::
 
 |_los sonidos y musica de freesound.org
 
-|_las imagenes de varias partes de la web
+|_las imágenes las saque de varias partes de la web
 
 ##SI PARTE DEL CONTENIDO MULTIMEDIA TE PERTENECE Y CONSIDERAS QUE DEBE REMOVERSE, CONTACTAME EN: luca.navalesi@gmail.com Y LO SACAMOS. 
